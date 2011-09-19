@@ -1,4 +1,3 @@
-
   1. Install the jekyll.  Required gem version >= 1.3.7
 
         $ gem install jekyll rdiscount
@@ -13,4 +12,5 @@
 
   4. Edit sources.  Of cource you should use Vim :)
   5. Verify with Web Browser.
-  6. Commit and pull request (or push for writers)
+  6. Validate HTML5 with [online HTML5 validator](http://html5.validator.nu/)
+  7. Commit and pull request (or push for writers)
