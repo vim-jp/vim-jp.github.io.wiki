@@ -1,6 +1,6 @@
   1. jekyllをインストールします。`gem version >= 1.3.7`が必要です。
 
-        $ gem install jekyll rdiscount
+        $ gem install jekyll redcarpet
 
   2. リポジトリへの更新アクセス権限がない場合は
 
