@@ -16,14 +16,14 @@
       1. `$ git clone git@github.com:vim-jp/vim-jp.github.com.git`
   4. jekyllをサーバモードで起動します。
 
-        $ jekyll --server --auto
+        $ jekyll serve --watch
 
      環境によっては jekyll がパスに通ったところにインストールされません。
 
-        $ ln -s /usr/local/lib/ruby/gems/1.9.1/gems/jekyll-0.12.1/bin/jekyll /usr/local/bin/
+        $ ln -s /usr/local/lib/ruby/gems/1.9.1/gems/jekyll-1.1.2/bin/jekyll /usr/local/bin/
 
      のようにシンボリックリンクを張るか、フルパスで起動します。
   5. ソースを修正します。もちろんVimですね？分かります。
-  6. ブラウザで`http://localhost:4000/`を開き確認します。 
+  6. ブラウザで<http://localhost:4000/>を開き確認します。 
   7. [online HTML5 validator](http://html5.validator.nu/)を使って検証します。
   8. リポジトリにpushし、更新権限の無い方はpull requestを送信します。
