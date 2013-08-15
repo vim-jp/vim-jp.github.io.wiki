@@ -11,9 +11,9 @@
   3. リポジトリをクローンします
     * vim-jp.github.com の push 権限が無い場合
       1. https://github.com/vim-jp/vim-jp.github.com.git を fork
-      1. $ git clone git@github.com:forkしたリポジトリ
+      2. `$ git clone git@github.com:vim-jp.github.com.git`
     * vim-jp.github.com の push 権限がある場合
-      * $ git clone git@github.com:vim-jp/vim-jp.github.com.git
+      1 `$ git clone git@github.com:vim-jp/vim-jp.github.com.git`
   4. jekyllをサーバモードで起動します。
 
         $ jekyll --server --auto
