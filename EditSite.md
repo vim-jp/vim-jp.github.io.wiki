@@ -18,6 +18,10 @@
 
         $ jekyll serve --watch
 
+     Bundlerを使う場合は
+
+        $ bundle exec jekyll serve -w
+
      環境によっては jekyll がパスに通ったところにインストールされません。
 
         $ ln -s /usr/local/lib/ruby/gems/1.9.1/gems/jekyll-1.1.2/bin/jekyll /usr/local/bin/
