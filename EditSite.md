@@ -3,8 +3,8 @@
         $ [sudo] gem install bundler
 2. リポジトリをクローンします
   * vim-jp.github.com の push 権限が無い場合
-    1. https://github.com/vim-jp/vim-jp.github.com.git を fork
-    2. `$ git clone git@github.com:vim-jp.github.com.git`
+    1. https://github.com/vim-jp/vim-jp.github.io を fork
+    2. `$ git clone git@github.com:${your_github_account}/vim-jp.github.io`
   * vim-jp.github.com の push 権限がある場合
     1. `$ git clone git@github.com:vim-jp/vim-jp.github.com.git`
 3. 依存関係の解決
